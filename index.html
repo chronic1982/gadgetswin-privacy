@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GadgetsWin – ochrana súkromia</title>
+<style>
+  body { font-family: "Segoe UI", system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px;
+         line-height: 1.6; color: #1d2330; background: #f7f8fa; }
+  h1 { font-size: 1.7rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  code { background: #e9ecf1; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>GadgetsWin</h1>
+<p>GadgetsWin je osobná desktopová aplikácia pre Windows 11 (gadgety: hodiny, počasie SHMÚ, záťaž procesora,
+Google Kalendár, telefón). Nie je verejne distribuovaná – používa ju iba jej autor na vlastnom počítači.</p>
+
+<h2 id="privacy">Zásady ochrany súkromia / Privacy policy</h2>
+<ul>
+  <li><b>Google Kalendár:</b> aplikácia číta udalosti a vytvára nové udalosti iba v kalendári prihláseného
+      používateľa (rozsahy <code>calendar.events</code> a <code>calendar.calendarlist.readonly</code>).
+      Dáta sa zobrazujú lokálne a <b>neposielajú sa nikomu ďalšiemu</b>.</li>
+  <li><b>Tokeny</b> prístupu sú uložené iba na počítači používateľa, šifrované systémom Windows (DPAPI).
+      Odhlásením v aplikácii sa token zmaže a odvolá.</li>
+  <li>Aplikácia <b>nemá server</b>, nezbiera analytiku, nepredáva ani nezdieľa žiadne údaje.</li>
+  <li>Ostatné zdroje: otvorené dáta SHMÚ (počasie) a OpenStreetMap Nominatim (vyhľadanie obce – posiela sa
+      iba zadaný názov).</li>
+</ul>
+<p lang="en"><i>English summary:</i> GadgetsWin is a personal, non-distributed Windows desktop app. Google Calendar data
+is only displayed locally on the user's own PC and is never shared, sold or sent to any server operated by the app.
+OAuth tokens are stored locally, encrypted with Windows DPAPI, and can be revoked at any time by signing out.</p>
+<p><small>Posledná aktualizácia: 8. 12. 2026</small></p>
+</body>
+</html>
